@@ -1,2 +1,3 @@
 User-agent: *
 Allow: /
+Sitemap: https://warehouse-floor-korea.vercel.app/sitemap.xml
